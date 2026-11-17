@@ -1,14 +1,14 @@
 # Robert Gizelo
 
-Full-Stack Developer — React, Next.js, TypeScript, Node.js/NestJS, React Native.
+Full-Stack AI Engineer — React, Next.js, TypeScript, Node.js/NestJS, LLM integrations.
 
-I build web and mobile products with founders and product teams: interfaces, APIs, data models and integrations, from requirements to release. 6+ years in software engineering with a strong frontend foundation.
+I build web, mobile and desktop products end to end and ship LLM features to production. 5+ years of commercial experience in React and TypeScript, 2+ years building Node.js/NestJS backends.
 
-**Recent work**
+## Recent work
 
-- **Girex** — fintech web app and React Native/Expo iOS app (TestFlight)
-- **Pactos** — workforce management platform: React, NestJS, Prisma, PostgreSQL
-- **SmartTeach** (Teaching Strategies) — design-system components, Storybook, accessibility
+- **Girex** — stablecoin card app: React web app, NestJS/PostgreSQL backend, React Native/Expo iOS app (TestFlight) and a Claude-based support bot that answers real users.
+- **Pactos** — AI CV autofill in production since the first release, plus timesheets and approval workflows (React, tRPC, NestJS, Prisma, PostgreSQL).
+- **Gimecs GmbH** — offline Electron + React app for welding machines over OPC UA, running at customer sites, with an LLM pipeline that turns PDF datasheets into structured data.
 
 Case studies: [gizelo.dev](https://gizelo.dev) · [LinkedIn](https://www.linkedin.com/in/gizelo/)
 
