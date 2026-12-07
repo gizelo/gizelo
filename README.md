@@ -1,6 +1,6 @@
 # Robert Gizelo
 
-Full-Stack AI Engineer — React, Next.js, TypeScript, Node.js/NestJS, LLM integrations.
+Full-Stack Engineer — React, Next.js, TypeScript, Node.js/NestJS, AI/LLM integrations.
 
 I build web, mobile and desktop products end to end and ship LLM features to production. 5+ years of commercial experience in React and TypeScript, 2+ years building Node.js/NestJS backends.
 
